@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+<div class="container">
+
+    <h1>🩺 Disease Prediction System</h1>
+
+    <form action="/predict" method="post">
+
+        <!-- Symptoms -->
+        <label>Fever</label>
+        <select name="fever">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Cough</label>
+        <select name="cough">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Headache</label>
+        <select name="headache">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Chest Pain</label>
+        <select name="chest_pain">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <label>Fatigue</label>
+        <select name="fatigue">
+            <option value="1">Yes</option>
+            <option value="0">No</option>
+        </select>
+
+        <!-- Numeric Inputs -->
+        <label>Age</label>
+        <input type="number" name="age" required>
+
+        <label>Blood Pressure</label>
+        <input type="number" name="bp" required>
+
+        <label>Sugar Level</label>
+        <input type="number" name="sugar" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <!-- Output -->
+    <h2>{{ prediction_text }}</h2>
+
+</div>
+</body>
+</html>

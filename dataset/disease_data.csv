@@ -1,0 +1,10 @@
+fever,cough,headache,chest_pain,fatigue,age,bp,sugar,disease
+1,1,1,0,1,25,120,90,Flu
+0,0,1,1,1,60,150,140,Heart Disease
+1,0,1,0,1,30,110,80,Diabetes
+0,1,0,1,0,45,135,120,Heart Disease
+1,1,0,0,1,22,115,85,Flu
+0,0,1,0,1,50,140,130,Diabetes
+1,1,1,0,1,28,118,92,Flu
+0,1,0,1,1,55,145,135,Heart Disease
+1,0,1,0,1,35,125,100,Diabetes
